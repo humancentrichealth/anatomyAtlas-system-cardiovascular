@@ -1,0 +1,10 @@
+{
+  "system": "cardiovascular",
+  "title": "Cardiovascular System (Heart, Arterial & Venous Trees, Microvasculature)",
+  "memberRepos": [
+    "anatomyAtlas-card-arteries",
+    "anatomyAtlas-card-heart",
+    "anatomyAtlas-card-micro",
+    "anatomyAtlas-card-veins"
+  ]
+}
